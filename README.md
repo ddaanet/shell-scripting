@@ -73,7 +73,7 @@ that shellcheck feedback is inactive; the bash 3.2 checks still run. Missing
 ## Installation
 
 ```
-/plugin marketplace add ddaanet/claude-plugins
+/plugin marketplace add ddaanet/plugins
 /plugin install shell-scripting@ddaanet
 ```
 
